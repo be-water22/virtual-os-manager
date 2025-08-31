@@ -1,0 +1,10 @@
+^C:\OS_PROJECT\BUILD\CMAKEFILES\4371DA9E237F455993FFD0C597DE0BC4\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/OS_Project -BC:/OS_Project/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/OS_Project/build/vomp_pro.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
